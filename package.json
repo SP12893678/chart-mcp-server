@@ -1,7 +1,7 @@
 {
   "name": "chart-mcp-server",
-  "version": "1.0.2",
-  "main": "index.js",
+  "version": "1.0.3",
+  "main": "build/index.js",
   "type": "module",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
@@ -13,10 +13,15 @@
   "bin": {
     "chart-mcp-server": "./build/index.js"
   },
-  "keywords": [],
-  "author": "",
+  "keywords": [
+    "mcp",
+    "chart",
+    "visualization",
+    "server"
+  ],
+  "author": "sp12893678",
   "license": "ISC",
-  "description": "",
+  "description": "MCP server for generating charts and visualizations",
   "dependencies": {
     "@antv/gpt-vis-ssr": "^0.2.1",
     "@modelcontextprotocol/sdk": "^1.17.1",
