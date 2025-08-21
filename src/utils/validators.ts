@@ -2,7 +2,7 @@ import { z } from "zod";
 
 // Zod 驗證 schema
 export const generateChartSchema = z.object({
-    type: z.enum(['line', 'bar', 'pie', 'scatter', 'area', 'column', 'donut', 'histogram', 'box', 'heatmap']),
+    type: z.enum(['line', 'bar', 'pie', 'scatter', 'area', 'column', 'treemap', 'word-cloud']),
     data: z.array(z.record(z.any())).min(1, "Data array cannot be empty"),
     config: z.object({
         title: z.string().optional(),

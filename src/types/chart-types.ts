@@ -6,10 +6,8 @@ export type ChartType =
     | 'scatter'   // 散點圖
     | 'area'      // 面積圖
     | 'column'    // 直條圖
-    | 'donut'     // 甜甜圈圖
-    | 'histogram' // 直方圖
-    | 'box'       // 箱線圖
-    | 'heatmap';  // 熱力圖
+    | 'treemap'   // 樹狀圖
+    | 'word-cloud'; // 文字雲
 
 // 輸出格式
 export type OutputFormat = 'png' | 'svg' | 'jpeg';
@@ -93,6 +91,11 @@ export interface ChartTypeInfo {
 export interface GetChartsResult {
     supportedCharts: ChartTypeInfo[];
     totalCount: number;
+    toolInfo?: {
+        message: string;
+        availableTools: string[];
+        advantages: string[];
+    };
 }
 
 // 預設配置
